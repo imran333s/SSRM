@@ -1,0 +1,19 @@
+<Solution>
+  <Project Path="SSRM.APIGateway/SSRM.APIGateway.csproj" />
+  <Project Path="SSRM.AR.API/SSRM.AR.API.csproj" />
+  <Project Path="SSRM.AR.Application/SSRM.AR.Application.csproj" Id="56f16f9d-5c38-496b-8a3e-e2dd8139d59f" />
+  <Project Path="SSRM.AR.Domain/SSRM.AR.Domain.csproj" Id="84004db4-93b4-4df6-850d-0f294585b718" />
+  <Project Path="SSRM.AR.Infrastructure/SSRM.AR.Infrastructure.csproj" Id="9a4fcbb0-d07a-47a1-8903-d2033e61bb7b" />
+  <Project Path="SSRM.EVBV.API/SSRM.EVBV.API.csproj" />
+  <Project Path="SSRM.EVBV.Application/SSRM.EVBV.Application.csproj" Id="7f0eda2b-92b5-4bf7-9a10-a5f272dd810a" />
+  <Project Path="SSRM.EVBV.Domain/SSRM.EVBV.Domain.csproj" />
+  <Project Path="SSRM.EVBV.Infrastructure/SSRM.EVBV.Infrastructure.csproj" Id="bd4c2811-4cc0-40fd-9bd0-3b9d571847b6" />
+  <Project Path="SSRM.IdentityServer.API/SSRM.IdentityServer.API.csproj" />
+  <Project Path="SSRM.IdentityServer.Application/SSRM.IdentityServer.Application.csproj" Id="75af25f8-69f4-41a8-9d05-c82716647f47" />
+  <Project Path="SSRM.IdentityServer.Domain/SSRM.IdentityServer.Domain.csproj" Id="b6311efa-004c-4f45-83dd-e604e4e2e0b3" />
+  <Project Path="SSRM.IdentityServer.Infrastructure/SSRM.IdentityServer.Infrastructure.csproj" Id="9e0858e7-42fb-4a8b-a0eb-f54c96ef28b5" />
+  <Project Path="SSRM.MedicalCoding.API/SSRM.MedicalCoding.API.csproj" />
+  <Project Path="SSRM.MedicalCoding.Application/SSRM.MedicalCoding.Application.csproj" Id="18b44016-7b22-4ebd-ae40-ef7195f69ddf" />
+  <Project Path="SSRM.MedicalCoding.Domain/SSRM.MedicalCoding.Domain.csproj" Id="a9573622-efab-40d2-9dcc-5b1d6de166d0" />
+  <Project Path="SSRM.MedicalCoding.Infrastructure/SSRM.MedicalCoding.Infrastructure.csproj" Id="8e53f420-f78a-4667-b10a-8860621677ae" />
+</Solution>

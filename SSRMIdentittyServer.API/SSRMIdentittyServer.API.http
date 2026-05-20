@@ -1,0 +1,6 @@
+@SSRMIdentittyServer.API_HostAddress = http://localhost:5212
+
+GET {{SSRMIdentittyServer.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

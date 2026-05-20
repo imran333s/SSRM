@@ -1,0 +1,16 @@
+﻿using SSRM.AR.Application.DTOs;
+using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace SSRM.AR.Application.Interfaces
+{
+    public interface ICountryService
+    {
+        Task<List<CountryDto>> GetAllAsync();
+        Task<CountryDto> GetByIdAsync(int id);
+        Task<CountryDto> AddAsync(CountryDto countryDto);
+        Task<CountryDto?> UpdateAsync(int id, CountryDto countryDto);
+        Task<bool> DeleteAsync(int id);
+    }
+}

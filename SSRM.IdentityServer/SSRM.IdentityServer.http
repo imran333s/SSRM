@@ -1,0 +1,6 @@
+@SSRM.IdentityServer_HostAddress = http://localhost:5174
+
+GET {{SSRM.IdentityServer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

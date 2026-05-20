@@ -1,0 +1,6 @@
+@SSRM.APIGateway_HostAddress = http://localhost:5119
+
+GET {{SSRM.APIGateway_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
